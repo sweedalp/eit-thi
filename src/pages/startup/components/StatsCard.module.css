@@ -1,0 +1,80 @@
+.card {
+  display: flex;
+  align-items: center;
+  background: var(--em-card-bg);
+  border-radius: 20px;
+  box-shadow: 0 2px 16px 0 rgba(16, 30, 54, 0.06);
+  padding: 2.2rem 2.4rem 2.2rem 2rem;
+  min-width: 0;
+  min-height: 120px;
+  transition: box-shadow 0.18s, transform 0.18s;
+  cursor: pointer;
+  outline: none;
+}
+.card:hover, .card:focus-visible {
+  box-shadow: 0 4px 24px 0 rgba(16, 30, 54, 0.12);
+  transform: translateY(-2px) scale(1.01);
+}
+.iconWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1.6rem;
+  background: var(--em-card-icon-bg, #fff);
+}
+.content {
+  flex: 1;
+  min-width: 0;
+}
+.titleRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.8rem;
+}
+.title {
+  font-size: 1.18rem;
+  font-weight: 500;
+  color: var(--em-text-primary);
+}
+.count {
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: var(--em-text-primary);
+  margin-left: 0.4rem;
+}
+.descRow {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 0.6rem;
+}
+.desc {
+  font-size: 1.01rem;
+  color: var(--em-text-secondary);
+}
+.badge {
+  font-size: 0.98rem;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.18em 1.1em;
+  margin-left: 0.7rem;
+  transition: background 0.18s, color 0.18s;
+}
+.action {
+  background: var(--em-badge-action-bg, #fff7e6);
+  color: var(--em-badge-action-text, #ff9800);
+  border: 1px solid var(--em-badge-action-border, #ffe0b2);
+}
+.verified {
+  background: var(--em-badge-verified-bg, #e6f9ed);
+  color: var(--em-badge-verified-text, #22c55e);
+  border: 1px solid var(--em-badge-verified-border, #b6f2d6);
+}
+.declined {
+  background: var(--em-badge-declined-bg, #ffeaea);
+  color: var(--em-badge-declined-text, #ff3b3b);
+  border: 1px solid var(--em-badge-declined-border, #ffc7c7);
+}

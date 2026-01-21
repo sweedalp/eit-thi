@@ -1,0 +1,121 @@
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 16px;
+  background: var(--em-table-bg, #fff);
+  box-shadow: none;
+}
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 1.04rem;
+  color: var(--em-text-primary);
+  background: transparent;
+}
+th, td {
+  padding: 1.1rem 1.2rem;
+  text-align: left;
+  white-space: nowrap;
+}
+th {
+  color: var(--em-text-secondary);
+  font-weight: 500;
+  font-size: 0.98rem;
+  background: transparent;
+}
+tr {
+  transition: background 0.18s;
+}
+.rowHover {
+  background: var(--em-table-row-hover, #f7f7fa);
+}
+.founder {
+  color: var(--em-link, #3b82f6);
+  cursor: pointer;
+  text-decoration: underline;
+}
+.stage {
+  display: inline-block;
+  padding: 0.18em 1.1em;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  border: 1.5px solid;
+  background: #fff;
+  margin-right: 0.2rem;
+}
+.stageA {
+  color: #22c55e;
+  border-color: #b6f2d6;
+  background: #e6f9ed;
+}
+.stageB {
+  color: #3b82f6;
+  border-color: #a5d8ff;
+  background: #e6f0fa;
+}
+.stageSeed {
+  color: #22c55e;
+  border-color: #b6f2d6;
+  background: #e6f9ed;
+}
+.stagePreseed {
+  color: #f59e0b;
+  border-color: #ffe0b2;
+  background: #fff7e6;
+}
+.progressWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.progressBar {
+  height: 8px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #ffe066 0%, #ffc300 100%);
+  transition: width 0.22s cubic-bezier(.4,0,.2,1);
+  min-width: 40px;
+  max-width: 120px;
+}
+.progressText {
+  font-size: 0.98rem;
+  color: var(--em-text-secondary);
+  margin-left: 0.3rem;
+}
+.status {
+  display: inline-block;
+  padding: 0.18em 1.1em;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  border: 1.5px solid;
+  margin-right: 0.2rem;
+  transition: background 0.18s, color 0.18s;
+}
+.statusApproved {
+  color: #22c55e;
+  border-color: #b6f2d6;
+  background: #e6f9ed;
+}
+.statusPending {
+  color: #f59e0b;
+  border-color: #ffe0b2;
+  background: #fff7e6;
+}
+.statusRejected {
+  color: #ff3b3b;
+  border-color: #ffc7c7;
+  background: #ffeaea;
+}
+.actionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.3em 0.6em;
+  border-radius: 6px;
+  transition: background 0.18s;
+}
+.actionBtn:hover, .actionBtn:focus-visible {
+  background: #f7f7fa;
+}

@@ -1,0 +1,36 @@
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 1.6rem;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.select {
+  border-radius: 10px;
+  border: 1.5px solid var(--em-border, #e5e7eb);
+  background: var(--em-input-bg, #fff);
+  color: var(--em-text-primary);
+  font-size: 1.04rem;
+  padding: 0.7em 1.2em;
+  outline: none;
+  transition: border 0.18s;
+}
+.select:focus-visible {
+  border-color: #3b82f6;
+}
+.search {
+  flex: 1 1 260px;
+  border-radius: 10px;
+  border: 1.5px solid var(--em-border, #e5e7eb);
+  background: var(--em-input-bg, #fff);
+  color: var(--em-text-primary);
+  font-size: 1.04rem;
+  padding: 0.7em 1.2em;
+  outline: none;
+  transition: border 0.18s;
+  margin-left: auto;
+}
+.search:focus-visible {
+  border-color: #3b82f6;
+}

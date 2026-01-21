@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import "./Header.css";
 import avatar from "../../assets/arab1.png";
 
-export default function Header({ isDarkMode, toggleTheme }) {
+export default function Header({ isDarkMode, toggleTheme, breadcrumb }) {
   const [profileOpen, setProfileOpen] = useState(false);
   const profileRef = useRef(null);
   const location = useLocation();
@@ -28,7 +28,9 @@ export default function Header({ isDarkMode, toggleTheme }) {
 
   return (
     <header className="em-header">
-      {isPortfolioPage ? (
+      {breadcrumb ? (
+        breadcrumb
+      ) : isPortfolioPage ? (
         <div className="em-header-breadcrumb">
           <span className="em-breadcrumb-item">Dashboard</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="em-breadcrumb-arrow">

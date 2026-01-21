@@ -1,0 +1,11 @@
+.startupMain {
+  padding: 2rem;
+  background: var(--em-bg);
+  min-height: 100vh;
+}
+
+.collapsed {
+  margin-left: 80px;
+}
+
+/* Add more styles as needed for the Startups page */

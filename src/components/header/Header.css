@@ -6,10 +6,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 24px 40px;
+  padding: 12px 32px; /* Reduced vertical and horizontal padding */
   background-color: #FFFFFF;
   border-bottom: 1px solid #E5E7EB;
-  min-height: 80px;
+  min-height: 48px; /* Reduced min-height */
   overflow: visible; /* 🔑 REQUIRED */
   position: relative;
   z-index: 100;
@@ -81,9 +81,9 @@
 /* ---------- THEME TOGGLE ---------- */
 .em-header-theme-toggle {
   all: unset;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   background: #ffffff;
   display: flex;
   align-items: center;
@@ -166,9 +166,9 @@
 /* ---------- NOTIFICATION ---------- */
 .em-header-notification {
   all: unset;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
   background: #ffffff;
   display: flex;
   align-items: center;
@@ -197,10 +197,10 @@
 
 .em-header-notification-dot {
   position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 8px;
-  height: 8px;
+  top: 6px;
+  right: 6px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: #EF4444;
   border: 2px solid #ffffff;
@@ -247,8 +247,8 @@
 /* Menu button */
 .em-header-profile-menu {
   all: unset;
-  width: 44px;
-  height: 44px;
+  width: 32px;
+  height: 32px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -256,17 +256,32 @@
   margin: 0;
   padding: 0;
   flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: background 0.2s, box-shadow 0.2s;
 }
 
 .em-header-profile-menu:hover {
   background: #F3F4F6;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transform: translateY(-1px);
+}
+.em-header-profile-menu:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.em-header-profile-menu:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
 }
 
 /* Avatar */
 .em-header-profile-avatar {
-  width: 44px;
-  height: 44px;
-  border-radius: 0 12px 12px 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 0 8px 8px 0;
   background: #E5E7EB;
   overflow: hidden;
   display: flex;

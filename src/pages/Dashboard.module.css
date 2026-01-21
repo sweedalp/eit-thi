@@ -1,0 +1,253 @@
+.dashboardMain {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 32px 0 32px;
+  background: var(--bg-primary);
+  min-height: 100vh;
+  transition: margin-left 220ms cubic-bezier(.4,0,.2,1);
+}
+.collapsed {
+  margin-left: 80px !important;
+}
+.titleSection {
+  margin-bottom: 18px;
+}
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.statsRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+@media (max-width: 1100px) {
+  .statsRow {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .statsRow {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .statsRow {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.heroRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.heroBanner {
+  flex: 2.2;
+  background: linear-gradient(90deg, #18181b 60%, #23272f 100%);
+  border-radius: 18px;
+  display: flex;
+  align-items: stretch;
+  min-height: 210px;
+  box-shadow: 0 2px 16px 0 rgba(16, 30, 54, 0.10);
+  overflow: hidden;
+  position: relative;
+}
+.heroText {
+  flex: 1.2;
+  padding: 36px 32px 36px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+  z-index: 2;
+}
+.heroText h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.heroSubtitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #d1d5db;
+}
+.heroDate {
+  font-size: 1rem;
+  color: #fbbf24;
+  margin-bottom: 18px;
+}
+.heroBtn {
+  background: #fbbf24;
+  color: #18181b;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(16, 30, 54, 0.10);
+  transition: background 180ms, box-shadow 180ms, transform 180ms;
+}
+.heroBtn:hover, .heroBtn:focus-visible {
+  background: #f59e0b;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 4px 16px 0 rgba(16, 30, 54, 0.16);
+}
+.heroBtn:active {
+  background: #fbbf24;
+  transform: scale(0.98);
+}
+.heroImg {
+  flex: 1.2;
+  background: url('/assets/crypto-hero.jpg') center/cover no-repeat;
+  min-width: 220px;
+  border-radius: 0 18px 18px 0;
+  z-index: 1;
+}
+.rightCards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 260px;
+}
+.investmentCard {
+  background: var(--card-bg);
+  border-radius: 18px;
+  box-shadow: 0 2px 16px 0 rgba(16, 30, 54, 0.06);
+  padding: 22px 22px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+.investmentTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.investmentAmount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+.infoIcon {
+  background: #eceafe;
+  color: #6366f1;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-left: 4px;
+}
+.monthSelector {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.month, .monthActive {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border-radius: 10px;
+  padding: 4px 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 180ms, color 180ms;
+}
+.monthActive {
+  background: #fbbf24;
+  color: #fff;
+}
+.month:focus-visible, .month:hover {
+  background: #eceafe;
+  color: #6366f1;
+}
+.middleRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.fundingTrend {
+  flex: 2.2;
+}
+.tokenizationStatus {
+  flex: 1;
+  min-width: 260px;
+}
+.sectionTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sectionSubtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+.marketOverview {
+  margin-bottom: 32px;
+}
+@media (max-width: 1100px) {
+  .dashboardMain {
+    padding: 18px 6px 0 6px;
+  }
+  .heroRow, .middleRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .rightCards, .tokenizationStatus {
+    min-width: 0;
+  }
+}
+@media (max-width: 900px) {
+  .dashboardMain {
+    padding: 10px 2px 0 2px;
+  }
+  .heroText {
+    padding: 18px 10px 18px 10px;
+  }
+  .heroImg {
+    min-width: 120px;
+  }
+}
+@media (max-width: 600px) {
+  .dashboardMain {
+    padding: 2px 0 0 0;
+  }
+  .heroBanner {
+    flex-direction: column;
+    border-radius: 12px;
+  }
+  .heroImg {
+    border-radius: 0 0 12px 12px;
+    min-width: 0;
+    min-height: 120px;
+  }
+}

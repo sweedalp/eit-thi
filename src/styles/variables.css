@@ -1,25 +1,23 @@
+
 :root {
-  /* Text Colors - Light Mode */
-  --text-primary: #111827;
-  --text-secondary: #6B7280;
-  --text-tertiary: #9CA3AF;
-  
-  /* Background Colors - Light Mode */
-  --card-bg: #FFFFFF;
-  --hover-bg: #F9FAFB;
-  --border-color: #E5E7EB;
-  
-  /* Brand Colors */
+  --bg-primary: #f8fafc;
+  --card-bg: #fff;
+  --card-bg-hover: #f3f4f6;
+  --text-primary: #18181b;
+  --text-secondary: #475569;
+  --text-tertiary: #a1a1aa;
+  --border-color: #e5e7eb;
   --primary-color: #4D7CFE;
   --primary-hover: #3B62CC;
 }
 
 /* Dark Mode Variables */
-.em-app--dark {
-  --text-primary: #F9FAFB;
-  --text-secondary: #D1D5DB;
-  --text-tertiary: #9CA3AF;
-  --card-bg: #1F2937;
-  --hover-bg: #374151;
-  --border-color: #374151;
+.em-app--dark, [data-theme='dark'] {
+  --bg-primary: #18181b;
+  --card-bg: #23272f;
+  --card-bg-hover: #18181b;
+  --text-primary: #fff;
+  --text-secondary: #d1d5db;
+  --text-tertiary: #a1a1aa;
+  --border-color: #23272f;
 }

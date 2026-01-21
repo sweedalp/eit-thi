@@ -2,12 +2,7 @@ import { useState, useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import Sidebar from "./components/sidebar/Sidebar";
 import Dashboard from "./pages/Dashboard";
-import ProfilePage from "./pages/profile/ProfilePage";
-import Portfolio from "./pages/Portfolio";
-import TokenPage from "./pages/token/TokenPage";
-import AnalyticsPage from "./pages/analytics/AnalyticsPage";
-import DocumentsPage from "./pages/documents/DocumentsPage";
-import DueDiligencePage from "./pages/diligence/DueDiligencePage";
+import Startup from "./pages/startup/Startup";
 import LoginPage from "./pages/auth/LoginPage";
 import LogoutModal from "./components/modals/LogoutModal";
 import "./App.css";
@@ -62,12 +57,7 @@ function AppContent() {
         <Routes>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/" element={<Dashboard isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
-          <Route path="/diligence" element={<DueDiligencePage isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
-          <Route path="/profile" element={<ProfilePage toggleTheme={toggleTheme} />} />
-          <Route path="/portfolio" element={<Portfolio toggleTheme={toggleTheme} />} />
-          <Route path="/documents" element={<DocumentsPage isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
-          <Route path="/dashboard/token" element={<TokenPage isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
-          <Route path="/dashboard/analytics" element={<AnalyticsPage isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
+          <Route path="/startups" element={<Startup isDarkMode={isDarkMode} toggleTheme={toggleTheme} sidebarCollapsed={sidebarCollapsed} />} />
         </Routes>
       </main>
 
